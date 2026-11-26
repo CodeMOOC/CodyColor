@@ -47,3 +47,13 @@ tasks:
     desc: Remove all containers (force, stop)
     cmds:
       - '{{.DC}} rm -fs'
+
+  start-database-manager:
+    desc: Start phpMyAdmin
+    cmds:
+      - '{{.DC}} up -d database-manager'
+
+  stop-database-manager:
+    desc: Stop phpMyAdmin
+    cmds:
+      - '{{.DC}} stop database-manager'
