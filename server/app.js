@@ -87,7 +87,7 @@ broker.connect({
             let userTotalMatches =
                 "SELECT COUNT(DISTINCT MatchId) as playerMatches " +
                 "FROM MatchParticipants " +
-                "WHERE UserId = " + database.escape(message.userId) + " AND IsWallUser = 1 ";
+                "WHERE UserId = " + database.escape(message.userId) + " AND IsWallUser = 1;";
 
             let bestMatchBot =
                 "SELECT Score AS points, PathLength AS pathLength, TimeMs as time " +
