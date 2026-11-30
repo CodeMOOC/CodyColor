@@ -2,7 +2,7 @@
  * database.js: fornisce utilities per la connessione al db
  */
 (function () {
-    let mysql = require('mysql');
+    var mysql = require('mysql2');
     let utils = require("./logs");
 
     const pool = mysql.createPool({

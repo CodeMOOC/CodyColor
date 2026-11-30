@@ -1,13 +1,14 @@
-FROM node:12.22-alpine
+
+FROM node:24-alpine
 
 WORKDIR /usr/src/app
 
 # Install dependencies
 COPY package*.json ./
-RUN npm install
+RUN npm ci --omit=dev
 
 # Install app
-COPY / ./
+COPY . ./
 
 # Run Node
-CMD [ "npm", "start" ]
+CMD ["npm", "start"]
