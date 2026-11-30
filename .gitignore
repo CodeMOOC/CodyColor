@@ -10,5 +10,3 @@ config.env
 config.local.env
 firebase-config.json
 client/src/environments/environment.development.ts
-client/src/environments/environment.prod.ts
-client/src/environments/environment.ts
